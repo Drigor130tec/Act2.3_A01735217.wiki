@@ -6,12 +6,25 @@ Esta actividad consiste en calcular el valor de Pi usando 1*10^9 pasos usando el
 ### Tiempos Maquina Virtual:
 * 4 Threads:
 
+![image](https://user-images.githubusercontent.com/100871742/203747268-556a3483-3e09-489c-a5ad-fa51393cab22.png)
 * 15 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203747479-77f19096-b29b-42ad-bea5-ce018d078ca5.png)
 * 20 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203747596-6a780efd-db8b-47b5-ba5c-101cd2bceb0b.png)
 * 35 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203747729-00f68ea6-13f0-4ed6-b79a-8998b9263459.png)
 * 50 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203747834-9d9407cf-b5ed-40b6-88c8-40129aa50f85.png)
 * 100 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203747952-314fd597-f20e-461f-983d-05bb9013e29c.png)
 * 150 Threads:
+
+![image](https://user-images.githubusercontent.com/100871742/203748103-e6717baa-7760-4b66-a4e0-cbe97c9b9846.png)
 
 ### Tiempos Raspberry:
 * 4 Threads:
@@ -41,6 +54,7 @@ Esta actividad consiste en códigos que mediante paralelización puedan resolver
 
 ### Tiempo Maquina Virtual:
 
+![image](https://user-images.githubusercontent.com/100871742/203750445-84b55e17-89e0-4a6f-ac66-02c060f065f9.png)
 ### Tiempo Raspberry:
 
 ![image](https://user-images.githubusercontent.com/100871742/203743544-7a690cc2-5de5-4f52-b19b-430f3d6422ec.png)
@@ -51,6 +65,7 @@ Esta actividad consiste en desarrollar un programa en C usando OpenMP que realic
 
 ### Tiempo Maquina Virtual:
 
+![image](https://user-images.githubusercontent.com/100871742/203751433-d77bb03f-cda4-4ad5-a52d-b0f101c7e4b8.png)
 ### Tiempo Raspberry:
 
 ![image](https://user-images.githubusercontent.com/100871742/203744448-260b24ec-2325-4d6e-b30a-a12ed3f512d6.png)
