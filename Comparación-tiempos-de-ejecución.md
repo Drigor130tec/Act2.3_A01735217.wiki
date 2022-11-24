@@ -15,4 +15,16 @@ Esta actividad consiste en códigos que mediante paralelización puedan resolver
 ### Tiempo Raspberry:
 ***
 ## Actividad 2.1
-Esta actividad consiste en desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imagenes de más de 2000 pixeles por lado. Originalmente esta actividad se realizo
+Esta actividad consiste en desarrollar un programa en C usando OpenMP que realice el efecto espejo con 20 diferentes imágenes de más de 2000 pixeles por lado.
+
+### Tiempo Maquina Virtual:
+
+### Tiempo Raspberry:
+***
+## Actividad 2.2
+Esta actividad consiste en realizar el efecto de desenfoque usando paralelización a una imagen 20 veces, con diferentes niveles de desenfoque, cada imagen tiene un nivel diferente.
+
+### Tiempo Maquina Virtual:
+
+### Tiempo Raspberry:
+***
