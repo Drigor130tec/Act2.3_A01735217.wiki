@@ -77,4 +77,7 @@ Esta actividad consiste en realizar el efecto de desenfoque usando paralelizaci√
 ### Tiempo Maquina Virtual:
 
 ### Tiempo Raspberry:
+
+![image](https://user-images.githubusercontent.com/100871742/203752107-9d45d2a1-8eeb-49ee-a305-fda46958241e.png)
+
 ***
