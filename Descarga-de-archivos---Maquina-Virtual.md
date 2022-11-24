@@ -1,0 +1,1 @@
+Para la maquina Virtual se utilizo este mismo repositorio para importar los archivos,todos los archivos/codigos necesarios para esta actividad ya se encontraban dentro del repositorio, únicamente utilizando el comando **git clone** quedando de la siguiente manera en la maquina virtual:
